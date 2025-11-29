@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+.env
+.env.*
+artifacts/
+cache/
+typechain/
+frontend/dist/
+frontend/node_modules/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
